@@ -1,0 +1,61 @@
+.special
+{
+    border:3px solid green;
+    text-align: center;
+    background-color: aquamarine;
+    margin: 0px 190px 0px 190px;
+
+}
+
+
+.Prasthanth
+{
+    border:5px solid rgb(90, 43, 246);
+    text-align: center;
+    color: rgb(207, 22, 53);
+    margin: 20px 210px 10px 210px;
+    background-color: rgb(218, 176, 209);
+}
+
+.img
+{
+    
+    margin: 5px 50px 10px 390px;
+}
+
+
+.active
+{
+    background-color: rgb(60, 8, 109);
+    color: azure;
+    text-align: center;
+    padding: 4px;
+    
+}
+
+.inactive
+{
+    background-color: black;
+    color: rgb(145, 186, 186);
+    text-align: center;
+    padding: 4px;
+}
+
+.actives
+{
+    background-color: rgb(25, 201, 49);
+    color: rgb(118, 22, 153);
+    margin:10px 250px 10px 350px;
+    text-align: center;
+    text-decoration: dotted;
+    opacity: 0.5;
+}
+.inactives
+{
+    background-color: rgb(75, 92, 16);
+    color: rgb(201, 248, 248);
+    margin:10px 250px 10px 350px;
+    text-align: center;
+    text-decoration: dotted;
+    opacity: 0.8;
+}
